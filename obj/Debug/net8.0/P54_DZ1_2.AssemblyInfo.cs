@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("P54_DZ1_2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4ff02ea840e04ec2f25509fc3323b88c3a71c566")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f14e598a8d3c57e4d605098d1ac6f13bbf58efc8")]
 [assembly: System.Reflection.AssemblyProductAttribute("P54_DZ1_2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("P54_DZ1_2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
