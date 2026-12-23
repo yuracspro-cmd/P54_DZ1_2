@@ -1,8 +1,8 @@
 ﻿//1
 Console.Write("Enter num from 1 to 100: ");
-string input = Console.ReadLine();
+int number = Convert.ToInt32(Console.ReadLine());
 
-if (!int.TryParse(input, out int number) || number < 1 || number > 100)
+if (number < 1 || number > 100)
 {
     Console.WriteLine("Must be a number from 1 to 100");
     return;
@@ -24,3 +24,6 @@ else
 {
     Console.WriteLine(number);
 }
+
+//2
+
